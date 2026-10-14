@@ -1,4 +1,10 @@
 # Home
+### Groupe 4
+- William STEVANT
+- 
+- 
+- 
+
 ## Table des matiere
 - [Décomposition du projet](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#us--epic-de-wish-)
 - [Technologie et librerie](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#technologie--librerie-possible)
