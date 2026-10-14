@@ -4,6 +4,8 @@
 
 **MVP** : traitement d’une image avec les pièces de monnaie ; détection automatique du montant total déposé sur la table avec affichage du résultat à l’utilisateur.
 
+***
+
 ## Échéances : 
 ### État des lieux d'octobre
 #### Objectifs
@@ -37,3 +39,7 @@ La démonstration constitue le cœur de la présentation : pensez à la prépare
 #### En pratique
 Il y a deux sessions de présentation. L'ordre de passage [est disponible ici](https://moodle.ephec.be/mod/page/view.php?id=819816). Chaque [groupe](https://moodle.ephec.be/mod/choicegroup/view.php?id=819819) participe à une des sessions qui aura lieu en présentiel.
 La présentation dure 10 minutes (démo incluse) et est suive de 10 minutes de questions/réponses.
+
+***
+
+<img width="705" height="935" alt="image" src="https://github.com/user-attachments/assets/1bb9015d-53d1-42a9-8ff3-101834abc150" />
