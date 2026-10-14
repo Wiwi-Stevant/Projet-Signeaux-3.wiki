@@ -4,11 +4,6 @@
 - [Technologie et librerie](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#technologie--librerie-possible)
 - [idées et reflections](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#technologie--librerie-possible)
 
-## Objectifs : 
-**Objectif** : concevoir un système qui calcule la somme totale d'un ensemble de pièces de monnaie (d'une devise quelconque autre que l'€) réparties sur une table.
-
-**MVP** : traitement d’une image avec les pièces de monnaie ; détection automatique du montant total déposé sur la table avec affichage du résultat à l’utilisateur.
-
 ## US / EPIC de Wish : 
 flemme un peux de faire des epic et us donc on vas juste essayer de décomposer le projet.
 - pouvoir importer des photos / prendre des photos
