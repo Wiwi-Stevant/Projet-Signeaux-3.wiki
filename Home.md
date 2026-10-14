@@ -1,5 +1,8 @@
 # Home
 ## Table des matiere
+- [Décomposition du projet](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#us--epic-de-wish-)
+- [Technologie et librerie](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#technologie--librerie-possible)
+- [idées et reflections](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#technologie--librerie-possible)
 
 ## US / EPIC de Wish : 
 flemme un peux de faire des epic et us donc on vas juste essayer de décomposer le projet.
