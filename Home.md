@@ -24,6 +24,8 @@ flemme un peux de faire des epic et us donc on vas juste essayer de décomposer 
 - **OpenCV** : simplifie les calcule, on devra moins utiliser des matrices complexes
   - supplement de NumPy
 - **OCR** : traduit les chiffer d'une image en texte 
+- **Modele YOLO** : ?
+  - se rensegner
 
 ## Reflection interessante : 
 utiliser plusieur detecteur de valeur d'image et comparer les resultat de chaqu'un d'eux pour s'assurer d'une meilleur fiabilité.
