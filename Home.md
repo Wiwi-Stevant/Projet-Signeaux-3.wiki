@@ -1,7 +1,7 @@
 # Home
 ### Groupe 4
 - William STEVANT
-- 
+- Eliott Sauvenière 
 - 
 - 
 
