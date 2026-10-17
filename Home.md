@@ -26,6 +26,7 @@ flemme un peux de faire des epic et us donc on vas juste essayer de décomposer 
 - **OCR** : traduit les chiffer d'une image en texte 
 - **Modele YOLO** : ?
   - se rensegner
+- Scikit image : 
 
 ## Reflection interessante : 
 utiliser plusieur detecteur de valeur d'image et comparer les resultat de chaqu'un d'eux pour s'assurer d'une meilleur fiabilité.
@@ -40,3 +41,8 @@ utiliser plusieur detecteur de valeur d'image et comparer les resultat de chaqu'
 - apprentissage profond ? -> TensorFlow ou PyTorch
   - possiblité
   - definition
+
+c'est quoi la transformé de hough (en entend beaucoup parler)
+- permet de detecter des cercle et d'indiquer son centre
+  - peux indiquer des chose qui ne sont pas des cercle
+  - si des pieces sont super poser, il peux ne pas reperer une pieces (juste a prendre des photos ou il ne sont pas superposer et faire croire a dewulf qu'on a oublier ce cas précis)
