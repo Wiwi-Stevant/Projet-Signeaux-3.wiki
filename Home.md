@@ -21,12 +21,20 @@ flemme un peux de faire des epic et us donc on vas juste essayer de décomposer 
 
 ## Technologie / librerie possible 
 - **NumPy** : pratique pour les calcule et vue en classe
-- **OpenCV** : simplifie les calcule, on devra moins utiliser des matrices complexes
-  - supplement de NumPy
+
+- **OpenCV** : 
+  - simplifie les calcule, on devra moins utiliser des matrices complexes
+    - supplement de NumPy
+  - permet la transformer de hough (.houghCircles)
+  - alternative a hough : .findContours
+
 - **OCR** : traduit les chiffer d'une image en texte 
+
 - **Modele YOLO** : ?
   - se rensegner
+
 - Scikit image : 
+  - permet la transformer de hough
 
 ## Reflection interessante : 
 utiliser plusieur detecteur de valeur d'image et comparer les resultat de chaqu'un d'eux pour s'assurer d'une meilleur fiabilité.
