@@ -31,3 +31,12 @@ flemme un peux de faire des epic et us donc on vas juste essayer de décomposer 
 utiliser plusieur detecteur de valeur d'image et comparer les resultat de chaqu'un d'eux pour s'assurer d'une meilleur fiabilité.
 - Risque : ralentir le programme (a tester pour voir si c'est acceptable)
 - point fort : meilleur fiabilité. si on utilise un nombre impaire, on prend la valeur la plus ressortit.
+
+2 type de reconnaisence d'image : 
+- traitement d'image classique -> OpenCV
+  - possiblité
+  - definition 
+
+- apprentissage profond ? -> TensorFlow ou PyTorch
+  - possiblité
+  - definition
