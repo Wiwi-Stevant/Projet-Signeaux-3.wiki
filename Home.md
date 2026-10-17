@@ -54,3 +54,6 @@ c'est quoi la transformé de hough (en entend beaucoup parler) ?
 - permet de detecter des cercle et d'indiquer son centre
   - peux indiquer des chose qui ne sont pas des cercle
   - si des pieces sont super poser, il peux ne pas reperer une pieces (juste a prendre des photos ou il ne sont pas superposer et faire croire a dewulf qu'on a oublier ce cas précis)
+
+c'est quoi watershed ?
+- permet de détecté les pieces mm si elle se touchent ?
