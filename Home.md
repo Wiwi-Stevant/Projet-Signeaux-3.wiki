@@ -61,3 +61,12 @@ c'est quoi watershed ?
 pas besoin de detecter le numero de la pieces car chaque pieces a une taille different 
 - probleme : la distance a la quel on prend la photo fait changer la taille de la piece 
   - solution : refiler le probleme a qqun d'autre 
+
+detecteur de bord avec convolution (slide 88)
+```
+0  1 0
+1 -4 1
+0  1 0
+```
+
+correlation (slide 98) : pas sure qu'on en ai besoin (si on ne se reffert qu'a la taille de la piece)
