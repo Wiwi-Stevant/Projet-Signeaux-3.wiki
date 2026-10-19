@@ -57,3 +57,7 @@ c'est quoi la transformé de hough (en entend beaucoup parler) ?
 
 c'est quoi watershed ?
 - permet de détecté les pieces mm si elle se touchent ?
+
+pas besoin de detecter le numero de la pieces car chaque pieces a une taille different 
+- probleme : la distance a la quel on prend la photo fait changer la taille de la piece 
+  - solution : refiler le probleme a qqun d'autre 
