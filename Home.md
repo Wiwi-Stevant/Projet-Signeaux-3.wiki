@@ -3,7 +3,7 @@
 - William STEVANT
 - Eliott Sauvenière 
 - Rayan Kinet 
-- 
+- Ismail Mehane
 
 ## Table des matiere
 - [Décomposition du projet](https://github.com/Wiwi-Stevant/Projet-Signeaux-3/wiki#us--epic-de-wish-)
