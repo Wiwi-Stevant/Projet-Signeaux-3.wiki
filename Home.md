@@ -31,7 +31,7 @@ flemme un peux de faire des epic et us donc on vas juste essayer de décomposer 
 - **OCR** : traduit les chiffer d'une image en texte 
 
 - **Modele YOLO** : ?
-  - se rensegner
+  - C'est une IA qui va traiter des images et vidéos.
 
 - Scikit image : 
   - permet la transformer de hough
