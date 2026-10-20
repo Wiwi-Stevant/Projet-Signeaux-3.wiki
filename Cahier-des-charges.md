@@ -8,4 +8,5 @@ En déplacement à l'étranger c'est parfois compliqué de suivre le taux de cha
 **MVP** : traitement d’une image avec les pièces de monnaie ; détection automatique du montant total déposé sur la table avec affichage du résultat à l’utilisateur.
 
 ## limite : 
+nous sommes obligé de renseigner la devise des pieces disposer sur la table. il n'y a donc aucune detection automatique.
 
